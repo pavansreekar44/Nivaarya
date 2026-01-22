@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nivaarya - User Verification</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <button class="back-btn" onclick="goBack()">←</button>
+        <div></div>
+    </header>
+
+    <div class="form-page fade-in">
+        <h1 class="page-title" style="font-weight: 400;">User verification</h1>
+
+        <form id="verifyForm">
+            <div class="form-group">
+                <label class="form-label" style="text-transform: none; font-size: 14px;">Enter the name as per
+                    aadhaar:</label>
+                <input type="text" class="form-input" placeholder="Full name as on Aadhaar" required>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" style="text-transform: none; font-size: 14px;">Enter last 4-digits of your
+                    aadhaar:</label>
+                <input type="text" class="form-input" maxlength="4" pattern="[0-9]{4}" placeholder="XXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" style="text-transform: none; font-size: 14px;">Phone number as per
+                    aadhaar:</label>
+                <input type="tel" class="form-input" placeholder="Phone number linked to Aadhaar" required>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" style="text-transform: none; font-size: 14px;">Enter the one time
+                    password:</label>
+                <input type="text" class="form-input" maxlength="6" pattern="[0-9]{6}" placeholder="Enter OTP" required>
+            </div>
+
+            <div class="text-center mt-20">
+                <button type="submit" class="btn btn-success" style="min-width: 140px; padding: 12px 40px;">
+                    verify
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="../js/app.js"></script>
+</body>
+
+</html>

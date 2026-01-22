@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nivaarya - Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Main Content -->
+    <div class="page-container fade-in" style="padding-top: 40px;">
+        <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="search a problem....." oninput="handleSearch(event)">
+        </div>
+
+        <div class="search-results">
+            <!-- Search results will appear here -->
+            <p class="text-center text-muted" style="margin-top: 100px;">
+                Start typing to search for problems in your area
+            </p>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="home.html" class="nav-item">
+            <span class="nav-icon">🏠</span>
+        </a>
+        <a href="search.html" class="nav-item active">
+            <span class="nav-icon">🔍</span>
+        </a>
+        <a href="report.html" class="nav-item">
+            <span class="nav-icon">⊕</span>
+        </a>
+        <a href="community.html" class="nav-item">
+            <span class="nav-icon">👥</span>
+        </a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+</body>
+
+</html>

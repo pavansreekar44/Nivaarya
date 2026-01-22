@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nivaarya - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay"></div>
+
+    <!-- Sidebar Menu -->
+    <nav class="sidebar">
+        <ul class="sidebar-menu">
+            <li>
+                <a href="#">
+                    <span class="menu-icon">⚙️</span>
+                    SETTINGS
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <span class="menu-icon">👤</span>
+                    PROFILE
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+        <button class="menu-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <button class="chat-btn" aria-label="Messages">💬</button>
+    </header>
+
+    <!-- Main Content -->
+    <div class="page-container fade-in">
+        <p class="text-muted text-small mb-20">Home Page</p>
+
+        <div class="categories-container">
+            <div class="category-card" onclick="openCategory('Infrastructure Issues')">
+                <span class="icon">🏗️</span>
+                <h3>Infrastructure<br>Issues</h3>
+            </div>
+
+            <div class="category-card" onclick="openCategory('Water & Drainage Issues')">
+                <span class="icon">🪣</span>
+                <h3>Water & Drainage<br>Issues</h3>
+            </div>
+
+            <div class="category-card" onclick="openCategory('Sanitation & Waste Management')">
+                <span class="icon">🗑️</span>
+                <h3>Sanitation & Waste<br>Management</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="home.html" class="nav-item active">
+            <span class="nav-icon">🏠</span>
+        </a>
+        <a href="search.html" class="nav-item">
+            <span class="nav-icon">🔍</span>
+        </a>
+        <a href="report.html" class="nav-item">
+            <span class="nav-icon">⊕</span>
+        </a>
+        <a href="community.html" class="nav-item">
+            <span class="nav-icon">👥</span>
+        </a>
+    </nav>
+
+    <script src="../js/app.js"></script>
+</body>
+
+</html>
