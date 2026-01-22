@@ -1,6 +1,6 @@
 // ======================================
 // NIVAARYA - Civic Problem Reporting App
-// Main JavaScript - HACKATHON DEMO VERSION
+// Main JavaScript
 // ======================================
 
 // Demo Credentials
@@ -125,9 +125,6 @@ function initForms() {
                 showToast('Please enter username and password', 'error');
             }
         });
-
-        // Add demo hint
-        addDemoHint(signinForm, 'Demo login: admin / admin');
     }
 
     // Verification Form - Always succeeds for demo (any Aadhaar/OTP works)
@@ -140,9 +137,6 @@ function initForms() {
                 window.location.href = 'home.html';
             }, 1200);
         });
-
-        // Add demo hint
-        addDemoHint(verifyForm, 'Demo: Enter any values - verification will succeed');
     }
 
     // Report Form - Always succeeds for demo
@@ -219,23 +213,7 @@ function showToast(message, type = 'success') {
     }, 2500);
 }
 
-// Add Demo Hint below a form
-function addDemoHint(form, text) {
-    const hint = document.createElement('div');
-    hint.className = 'demo-hint';
-    hint.innerHTML = `💡 <strong>Demo:</strong> ${text}`;
-    hint.style.cssText = `
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        color: white;
-        padding: 10px 16px;
-        border-radius: 8px;
-        font-size: 12px;
-        margin-top: 20px;
-        text-align: center;
-        box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
-    `;
-    form.appendChild(hint);
-}
+// Demo hint function removed
 
 // Navigation Helper
 function navigateTo(page) {
